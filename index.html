@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Nadia</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ── NAVBAR ─────────────────────── -->
+<nav class="navbar">
+    <div class="navbar__logo">
+        <span class="logo-icon">&#9670;</span>
+        <span class="logo-text">DevStudio</span>
+    </div>
+
+    <ul class="navbar__links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="navbar__cta">
+        <a href="#" class="btn-primary">Hire Me</a>
+    </div>
+
+    <button id="dark-toggle" class="dark-btn">🌙 Dark Mode</button>
+</nav>
+
+<!-- ── HERO SECTION ────────────────── -->
+<section class="hero" id="home">
+<div class="container">
+
+<h1 class="hero__title">
+Hi, saya <span class="highlight">Nadia Puspita</span><br>
+Web Developer
+</h1>
+
+<img src="foto.jpeg" alt="Foto Saya">
+
+<p class="hero__desc">
+Perkenalkan, saya Nadia Puspita, mahasiswa yang memiliki minat pada bidang teknologi,
+khususnya pengembangan website.
+</p>
+
+<div class="hero__actions">
+<a href="#portfolio" class="btn-primary">Lihat Portfolio</a>
+<a href="#contact" class="btn-outline">Hubungi Saya</a>
+</div>
+
+</div>
+</section>
+
+<section class="water-section">
+
+<h2>Daily Water Tracker 💧</h2>
+
+<div class="water-glass">
+
+<div id="water-fill">
+
+<div class="bubble b1"></div>
+<div class="bubble b2"></div>
+<div class="bubble b3"></div>
+
+</div>
+
+<div class="glass-text">
+<span id="angka-counter">0</span>
+<p>/ 8 gelas</p>
+</div>
+
+</div>
+
+<div class="counter-container">
+<button id="btn-kurang" class="counter-btn">−</button>
+<button id="btn-tambah" class="counter-btn">+</button>
+</div>
+
+<p id="counter-pesan">Yuk mulai minum air!</p>
+
+</section>
+
+
+
+<!-- ── DATA DIRI ───────────────── -->
+<section class="data-diri">
+<div class="container">
+
+<h2 class="section-title">Data Diri</h2>
+
+<div class="profile-card">
+
+<div class="profile-info">
+
+<div class="info-item">
+<span>Nama Lengkap</span>
+<p>Nadia Puspita</p>
+</div>
+
+<div class="info-item">
+<span>Tempat, Tanggal Lahir</span>
+<p>Medan, 09 November 2006</p>
+</div>
+
+<div class="info-item">
+<span>Pendidikan</span>
+<p>Mahasiswa Sistem Informasi</p>
+</div>
+
+<div class="info-item">
+<span>Domisili</span>
+<p>Medan</p>
+</div>
+
+<div class="info-item">
+<span>Status</span>
+<p>Mahasiswa</p>
+</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
+
+<!-- ── KEAHLIAN ───────────────── -->
+<section class="skills" id="about">
+<div class="container">
+
+<h2 class="section-title">Keahlian Saya</h2>
+<p class="section-subtitle">Teknologi yang saya kuasai</p>
+
+<div class="skills__grid">
+
+<div class="skill-card">
+<div class="skill-card__icon">📄</div>
+<h3>HTML5</h3>
+<p>Semantic markup dan struktur dokumen yang baik.</p>
+</div>
+
+<div class="skill-card">
+<div class="skill-card__icon">🎨</div>
+<h3>CSS3</h3>
+<p>Flexbox, Grid, animasi, dan responsive design.</p>
+</div>
+
+<div class="skill-card">
+<div class="skill-card__icon">⚡</div>
+<h3>JavaScript</h3>
+<p>DOM manipulation dan interaktif modern.</p>
+</div>
+
+<div class="skill-card">
+<div class="skill-card__icon">🔗</div>
+<h3>Git & GitHub</h3>
+<p>Version control dan kolaborasi tim.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+
+<!-- ── PROJECT ───────────────── -->
+<section id="portfolio">
+<div class="container">
+
+<h1>Projek Saya</h1>
+<p>Beberapa projek yang pernah saya buat</p>
+
+<div class="project-container">
+
+<div class="card">
+<img src="gambar.png">
+<h2>Aplikasi Sederhana</h2>
+<p>Aplikasi sederhana menggunakan JavaScript</p>
+</div>
+
+<div class="card">
+<img src="gambar1.jpeg">
+<h2>Login Form</h2>
+<p>Login form sederhana menggunakan Python</p>
+</div>
+
+<div class="card">
+<img src="foto1.png">
+<h2>Website Portofolio</h2>
+<p>Website portofolio menggunakan HTML dan CSS</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ── CONTACT ───────────────── -->
+<section class="contact" id="contact">
+<div class="container">
+
+<h2 class="section-title">Contact Me</h2>
+<p class="section-subtitle">Silakan hubungi saya</p>
+
+<div class="contact-grid">
+
+<a href="mailto:puspitanadia987@gmail.com" class="contact-card">
+<div class="contact-icon">📧</div>
+<h3>Email</h3>
+<p>puspitanadia987@gmail.com</p>
+</a>
+
+<a href="#" class="contact-card">
+<div class="contact-icon">📱</div>
+<h3>WhatsApp</h3>
+<p>0822xxxxxxx</p>
+</a>
+
+<a href="https://instagram.com/ndiapsptaa" class="contact-card">
+<div class="contact-icon">📷</div>
+<h3>Instagram</h3>
+<p>@ndiapsptaa</p>
+</a>
+
+</div>
+</div>
+</section>
+
+
+<!-- ── FOOTER ───────────────── -->
+<footer class="footer">
+<div class="container">
+
+<span class="footer__brand">◆ DevStudio</span>
+
+<p class="footer__copy">
+© 2025 Nadia Puspita. Dibuat dengan HTML & CSS.
+</p>
+
+<section class="form-section">
+  <h2>Hubungi Kami</h2>
+  <div class="form-container">
+    <input type="text" id="input-nama" placeholder="Nama lengkap" />
+    <input type="email" id="input-email" placeholder="Alamat email" />
+    <textarea id="input-pesan" placeholder="Pesan kamu..." rows="4"></textarea>
+    <button id="btn-kirim">Kirim Pesan</button>
+    <div id="form-feedback" class="feedback hidden"></div>
+  </div>
+</section>
+
+
+</div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
